@@ -1,0 +1,13 @@
+python-dotenv
+pandas
+numpy
+pymongo
+certifi
+pymongo[srv]
+pymongo
+scikit_learn
+dill
+pyaml
+mlflow
+
+## -e . 
